@@ -75,6 +75,23 @@ def cell(text):
     return re.sub(r"\s+", " ", text).replace("|", "\\|").strip()
 
 
+def unlink_outside(src, folder):
+    """Text of src with links that leave `folder` turned into plain text.
+
+    Obsidian cannot follow a link to a file outside the vault, so
+    `[text](../integrations/x.md)` becomes plain text naming the repo path.
+    """
+    def repl(m):
+        target = (src.parent / m.group(2).split("#")[0]).resolve()
+        if folder in target.parents or not target.is_relative_to(ROOT):
+            return m.group(0)
+        path = target.relative_to(ROOT).as_posix()
+        if m.group(1).strip("`") == path:
+            return f"`{path}` (in de repo)"
+        return f"{m.group(1)} (`{path}` in de repo)"
+    return re.sub(r"\[([^\]]+)\]\((\.\.?/[^)\s]+)\)", repl, src.read_text("utf-8"))
+
+
 def build(out):
     divisions = json.loads((ROOT / "divisions.json").read_text("utf-8"))["divisions"]
     total = 0
@@ -128,7 +145,7 @@ def build(out):
             rel = src.relative_to(ROOT / source)
             dest = out / folder / rel
             dest.parent.mkdir(parents=True, exist_ok=True)
-            shutil.copyfile(src, dest)
+            dest.write_text(unlink_outside(src, ROOT / source), "utf-8")
             links.append(f"- [[{(Path(folder) / rel).with_suffix('').as_posix()}"
                          f"|{rel.with_suffix('').as_posix()}]]")
         extra_sections += ["", f"## {folder}", "", *links]
