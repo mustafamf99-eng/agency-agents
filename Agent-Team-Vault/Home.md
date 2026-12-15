@@ -45,6 +45,7 @@ Een team is een groep agents voor één soort werk. Alles op een rij: [[Teams/Te
 ## Strategie
 
 - [[Strategie/EXECUTIVE-BRIEF|EXECUTIVE-BRIEF]]
+- [[Strategie/Obsidian-Workflow-Strategy-Agent|Obsidian-Workflow-Strategy-Agent]]
 - [[Strategie/QUICKSTART|QUICKSTART]]
 - [[Strategie/coordination/agent-activation-prompts|coordination/agent-activation-prompts]]
 - [[Strategie/coordination/handoff-templates|coordination/handoff-templates]]
