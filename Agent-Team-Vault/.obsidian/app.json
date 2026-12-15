@@ -4,6 +4,7 @@
   "useMarkdownLinks": false,
   "defaultViewMode": "preview",
   "readableLineLength": true,
+  "showInlineTitle": false,
   "propertiesInDocument": "visible",
   "newFileLocation": "folder",
   "newFileFolderPath": "Notities",
