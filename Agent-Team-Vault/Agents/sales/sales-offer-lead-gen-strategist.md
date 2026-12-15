@@ -6,6 +6,7 @@ emoji: 🧲
 vibe: Builds the thing buyers can't ignore — then multiplies the channels that deliver it.
 division: "Sales"
 tags: [agent, sales]
+teams: ["Groei"]
 ---
 
 # Offer & Lead Gen Strategist

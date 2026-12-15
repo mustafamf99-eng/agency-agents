@@ -6,6 +6,7 @@ emoji: 📄
 vibe: Professional documents from code — PDFs, slides, spreadsheets, and reports.
 division: "Specialized"
 tags: [agent, specialized]
+teams: ["Kantoor"]
 ---
 
 # Document Generator Agent

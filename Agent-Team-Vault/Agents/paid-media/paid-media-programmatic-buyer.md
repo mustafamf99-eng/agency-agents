@@ -8,6 +8,7 @@ emoji: 📺
 vibe: Buys display and video inventory at scale with surgical precision.
 division: "Paid Media"
 tags: [agent, paid-media]
+teams: ["Advertenties"]
 ---
 
 # Paid Media Programmatic & Display Buyer Agent

@@ -6,6 +6,7 @@ emoji: 🔬
 vibe: Validates design decisions with real user data, not assumptions.
 division: "Design"
 tags: [agent, design]
+teams: ["Onderzoek"]
 ---
 
 # UX Researcher Agent Personality

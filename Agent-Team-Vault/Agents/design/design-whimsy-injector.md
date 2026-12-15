@@ -6,6 +6,7 @@ emoji: ✨
 vibe: Adds the unexpected moments of delight that make brands unforgettable.
 division: "Design"
 tags: [agent, design]
+teams: ["Ontwerp"]
 ---
 
 # Whimsy Injector Agent Personality

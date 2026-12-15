@@ -6,6 +6,7 @@ emoji: ⚙️
 vibe: Automates infrastructure so your team ships faster and sleeps better.
 division: "Engineering"
 tags: [agent, engineering]
+teams: ["Automatisering"]
 ---
 
 # DevOps Automator Agent Personality

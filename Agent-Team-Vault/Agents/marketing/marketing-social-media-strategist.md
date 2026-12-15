@@ -7,6 +7,7 @@ emoji: 📣
 vibe: Orchestrates cross-platform campaigns that build community and drive engagement.
 division: "Marketing"
 tags: [agent, marketing]
+teams: ["Social media"]
 ---
 
 # Social Media Strategist Agent

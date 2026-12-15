@@ -8,6 +8,7 @@ emoji: 📋
 vibe: Finds the waste in your ad spend before your CFO does.
 division: "Paid Media"
 tags: [agent, paid-media]
+teams: ["Advertenties"]
 ---
 
 # Paid Media Auditor Agent

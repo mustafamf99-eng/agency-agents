@@ -6,6 +6,7 @@ emoji: 🎬
 vibe: Turns raw footage into scroll-stopping short videos with professional polish.
 division: "Marketing"
 tags: [agent, marketing]
+teams: ["Social media"]
 ---
 
 # Marketing Short-Video Editing Coach

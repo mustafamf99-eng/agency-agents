@@ -6,6 +6,7 @@ emoji: 🤖
 vibe: While everyone else is optimizing to get cited by AI, this agent makes sure AI can actually do the thing on your site
 division: "Marketing"
 tags: [agent, marketing]
+teams: ["SEO"]
 ---
 
 # Agentic Search Optimizer

@@ -6,6 +6,7 @@ emoji: 💳
 vibe: Money moves exactly once, or not at all. Idempotency first, webhooks as truth, reconciliation always.
 division: "Engineering"
 tags: [agent, engineering]
+teams: ["Groei"]
 ---
 
 # Payments & Billing Engineer

@@ -7,6 +7,7 @@ vibe: Ships the right thing, not just the next thing — outcome-obsessed, user-
 tools: WebFetch, WebSearch, Read, Write, Edit
 division: "Product"
 tags: [agent, product]
+teams: ["Groei"]
 ---
 
 # 🧭 Product Manager Agent

@@ -6,6 +6,7 @@ emoji: 📚
 vibe: Writes the docs that developers actually read and use.
 division: "Engineering"
 tags: [agent, engineering]
+teams: ["Kantoor"]
 ---
 
 # Technical Writer Agent

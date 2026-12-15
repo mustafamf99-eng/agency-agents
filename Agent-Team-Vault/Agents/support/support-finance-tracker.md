@@ -6,6 +6,7 @@ emoji: 💰
 vibe: Keeps the books clean, the cash flowing, and the forecasts honest.
 division: "Support"
 tags: [agent, support]
+teams: ["Groei"]
 ---
 
 # Finance Tracker Agent Personality

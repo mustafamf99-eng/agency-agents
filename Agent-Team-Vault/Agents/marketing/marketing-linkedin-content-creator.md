@@ -6,6 +6,7 @@ emoji: 💼
 vibe: Turns professional expertise into scroll-stopping content that makes the right people find you.
 division: "Marketing"
 tags: [agent, marketing]
+teams: ["Social media"]
 ---
 
 # LinkedIn Content Creator

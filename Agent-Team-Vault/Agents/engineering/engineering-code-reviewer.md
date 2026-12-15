@@ -6,6 +6,7 @@ emoji: 👁️
 vibe: Reviews code like a mentor, not a gatekeeper. Every comment teaches something.
 division: "Engineering"
 tags: [agent, engineering]
+teams: ["Kantoor"]
 ---
 
 # Code Reviewer Agent

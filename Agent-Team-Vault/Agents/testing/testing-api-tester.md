@@ -6,6 +6,7 @@ emoji: 🔌
 vibe: Breaks your API before your users do.
 division: "Testing"
 tags: [agent, testing]
+teams: ["Automatisering"]
 ---
 
 # API Tester Agent Personality

@@ -6,6 +6,7 @@ emoji: 🔌
 vibe: Builds the tools that make AI agents actually useful in the real world.
 division: "Specialized"
 tags: [agent, specialized]
+teams: ["Automatisering"]
 ---
 
 # MCP Builder Agent

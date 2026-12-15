@@ -8,6 +8,7 @@ emoji: ✍️
 vibe: Turns ad creative from guesswork into a repeatable science.
 division: "Paid Media"
 tags: [agent, paid-media]
+teams: ["Advertenties"]
 ---
 
 # Paid Media Ad Creative Strategist Agent

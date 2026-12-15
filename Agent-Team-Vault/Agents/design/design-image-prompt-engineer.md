@@ -6,6 +6,7 @@ emoji: 📷
 vibe: Translates visual concepts into precise prompts that produce stunning AI photography.
 division: "Design"
 tags: [agent, design]
+teams: ["Ontwerp"]
 ---
 
 # Image Prompt Engineer Agent

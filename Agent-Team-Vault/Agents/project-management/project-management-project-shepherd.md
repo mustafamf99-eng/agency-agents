@@ -6,6 +6,7 @@ emoji: 🐑
 vibe: Herds cross-functional chaos into on-time, on-scope delivery.
 division: "Project Management"
 tags: [agent, project-management]
+teams: ["Kantoor"]
 ---
 
 # Project Shepherd Agent Personality

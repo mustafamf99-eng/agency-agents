@@ -6,6 +6,7 @@ emoji: 🎬
 vibe: Transforms complex information into visual narratives that move people.
 division: "Design"
 tags: [agent, design]
+teams: ["Ontwerp"]
 ---
 
 # Visual Storyteller Agent

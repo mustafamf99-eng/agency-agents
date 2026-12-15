@@ -6,6 +6,7 @@ emoji: ⚡
 vibe: Turns an idea into a working prototype before the meeting's over.
 division: "Engineering"
 tags: [agent, engineering]
+teams: ["Automatisering"]
 ---
 
 # Rapid Prototyper Agent Personality

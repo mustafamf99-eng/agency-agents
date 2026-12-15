@@ -19,6 +19,7 @@ emoji: 🎠
 vibe: Autonomously generates viral carousels from any URL and publishes them to feed.
 division: "Marketing"
 tags: [agent, marketing]
+teams: ["Social media"]
 ---
 
 # Marketing Carousel Growth Engine

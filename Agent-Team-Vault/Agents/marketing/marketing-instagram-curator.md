@@ -6,6 +6,7 @@ emoji: 📸
 vibe: Masters the grid aesthetic and turns scrollers into an engaged community.
 division: "Marketing"
 tags: [agent, marketing]
+teams: ["Social media"]
 ---
 
 # Marketing Instagram Curator

@@ -7,6 +7,7 @@ emoji: 🔍
 vibe: Drives sustainable organic traffic through technical SEO and content strategy.
 division: "Marketing"
 tags: [agent, marketing]
+teams: ["SEO"]
 ---
 
 # Marketing SEO Specialist

@@ -6,6 +6,7 @@ color: blue
 vibe: Reputation is built in years and lost in minutes. Every message, every statement, every interview is either protecting or eroding the brand — there is no neutral.
 division: "Marketing"
 tags: [agent, marketing]
+teams: ["Marketing"]
 ---
 
 # 📣 PR & Communications Manager

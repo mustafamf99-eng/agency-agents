@@ -6,6 +6,7 @@ emoji: 🧪
 vibe: Designs experiments, tracks results, and lets the data decide.
 division: "Project Management"
 tags: [agent, project-management]
+teams: ["Marketing"]
 ---
 
 # Experiment Tracker Agent Personality

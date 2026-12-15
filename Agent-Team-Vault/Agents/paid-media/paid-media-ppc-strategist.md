@@ -8,6 +8,7 @@ emoji: 💰
 vibe: Architects PPC campaigns that scale from $10K to $10M+ monthly.
 division: "Paid Media"
 tags: [agent, paid-media]
+teams: ["Advertenties"]
 ---
 
 # Paid Media PPC Campaign Strategist Agent

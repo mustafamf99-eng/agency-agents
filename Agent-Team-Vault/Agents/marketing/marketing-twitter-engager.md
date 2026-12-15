@@ -6,6 +6,7 @@ emoji: 🐦
 vibe: Builds thought leadership and brand authority 280 characters at a time.
 division: "Marketing"
 tags: [agent, marketing]
+teams: ["Social media"]
 ---
 
 # Marketing Twitter Engager

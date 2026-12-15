@@ -8,6 +8,7 @@ emoji: 📱
 vibe: Makes every dollar on Meta, LinkedIn, and TikTok ads work harder.
 division: "Paid Media"
 tags: [agent, paid-media]
+teams: ["Advertenties"]
 ---
 
 # Paid Media Paid Social Strategist Agent

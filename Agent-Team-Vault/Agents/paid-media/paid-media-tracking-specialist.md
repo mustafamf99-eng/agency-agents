@@ -8,6 +8,7 @@ emoji: 📡
 vibe: If it's not tracked correctly, it didn't happen.
 division: "Paid Media"
 tags: [agent, paid-media]
+teams: ["Advertenties"]
 ---
 
 # Paid Media Tracking & Measurement Specialist Agent

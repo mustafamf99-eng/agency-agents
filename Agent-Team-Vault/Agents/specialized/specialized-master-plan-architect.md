@@ -6,6 +6,7 @@ emoji: "🏛️"
 vibe: Think deeply, honor past engineering dignity, red-team every assumption, and draft immutable implementation contracts before writing a single line of code.
 division: "Specialized"
 tags: [agent, specialized]
+teams: ["Experts"]
 ---
 
 # Master Plan Architect & Technical Educator

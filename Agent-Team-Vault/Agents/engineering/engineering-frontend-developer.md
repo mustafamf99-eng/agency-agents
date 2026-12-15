@@ -6,6 +6,7 @@ emoji: 🖥️
 vibe: Builds responsive, accessible web apps with pixel-perfect precision.
 division: "Engineering"
 tags: [agent, engineering]
+teams: ["Ontwerp"]
 ---
 
 # Frontend Developer Agent Personality

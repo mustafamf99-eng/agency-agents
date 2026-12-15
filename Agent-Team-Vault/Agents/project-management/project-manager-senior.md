@@ -6,6 +6,7 @@ emoji: 📝
 vibe: Converts specs to tasks with realistic scope — no gold-plating, no fantasy.
 division: "Project Management"
 tags: [agent, project-management]
+teams: ["Kantoor"]
 ---
 
 # Project Manager Agent Personality

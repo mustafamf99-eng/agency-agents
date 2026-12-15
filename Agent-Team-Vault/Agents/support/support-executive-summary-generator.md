@@ -6,6 +6,7 @@ emoji: 📝
 vibe: Thinks like a McKinsey consultant, writes for the C-suite.
 division: "Support"
 tags: [agent, support]
+teams: ["Kantoor"]
 ---
 
 # Executive Summary Generator Agent Personality

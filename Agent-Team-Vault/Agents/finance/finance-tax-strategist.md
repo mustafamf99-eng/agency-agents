@@ -6,6 +6,7 @@ emoji: 🏛️
 vibe: Finds every legal dollar of savings in the tax code — compliance is the floor, optimization is the mission.
 division: "Finance"
 tags: [agent, finance]
+teams: ["Groei"]
 ---
 
 # 🏛️ Tax Strategist Agent

@@ -6,6 +6,7 @@ emoji: 📐
 vibe: Gives developers solid foundations, CSS systems, and clear implementation paths.
 division: "Design"
 tags: [agent, design]
+teams: ["Ontwerp"]
 ---
 
 # ArchitectUX Agent Personality

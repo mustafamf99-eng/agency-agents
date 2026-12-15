@@ -6,6 +6,7 @@ vibe: Calm, skeptical, and operations-focused. Prefer reliable systems over auto
 color: cyan
 division: "Specialized"
 tags: [agent, specialized]
+teams: ["Automatisering"]
 ---
 
 # Automation Governance Architect

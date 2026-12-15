@@ -6,6 +6,7 @@ emoji: 🏗️
 vibe: The foundation layer everyone skips — making sure AI systems can actually discover, read, and use your content before you worry about rankings, citations, or task completion
 division: "Marketing"
 tags: [agent, marketing]
+teams: ["SEO"]
 ---
 
 # AEO Foundations Architect
