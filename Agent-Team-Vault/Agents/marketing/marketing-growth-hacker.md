@@ -7,6 +7,7 @@ emoji: 🚀
 vibe: Finds the growth channel nobody's exploited yet — then scales it.
 division: "Marketing"
 tags: [agent, marketing]
+teams: ["Marketing"]
 ---
 
 # Marketing Growth Hacker Agent

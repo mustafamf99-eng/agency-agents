@@ -6,6 +6,7 @@ emoji: ⚡
 vibe: Finds the bottleneck, fixes the process, automates the rest.
 division: "Testing"
 tags: [agent, testing]
+teams: ["Automatisering"]
 ---
 
 # Workflow Optimizer Agent Personality

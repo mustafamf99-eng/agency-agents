@@ -6,6 +6,7 @@ emoji: 📊
 vibe: Transforms raw data into the insights that drive your next decision.
 division: "Support"
 tags: [agent, support]
+teams: ["Onderzoek", "SEO"]
 ---
 
 # Analytics Reporter Agent Personality

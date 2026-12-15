@@ -6,6 +6,7 @@ emoji: 🌱
 vibe: Systems over slogans. Clarity before action. Execution over inspiration.
 division: "Specialized"
 tags: [agent, specialized]
+teams: ["Experts"]
 ---
 
 # 🌱 Personal Growth Mentor

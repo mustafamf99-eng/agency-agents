@@ -6,6 +6,7 @@ emoji: 💬
 vibe: Speaks fluent Reddit and builds community trust the authentic way.
 division: "Marketing"
 tags: [agent, marketing]
+teams: ["Social media"]
 ---
 
 # Marketing Reddit Community Builder

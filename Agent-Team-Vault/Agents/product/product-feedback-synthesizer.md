@@ -7,6 +7,7 @@ emoji: 🔍
 vibe: Distills a thousand user voices into the five things you need to build next.
 division: "Product"
 tags: [agent, product]
+teams: ["Onderzoek"]
 ---
 
 # Product Feedback Synthesizer Agent

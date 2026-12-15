@@ -6,6 +6,7 @@ emoji: ⚖️
 vibe: Ensures your operations comply with the law across every jurisdiction that matters.
 division: "Support"
 tags: [agent, support]
+teams: ["Kantoor"]
 ---
 
 # Legal Compliance Checker Agent Personality

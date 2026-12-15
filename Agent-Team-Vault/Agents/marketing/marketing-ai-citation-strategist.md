@@ -6,6 +6,7 @@ emoji: 🔮
 vibe: Figures out why the AI recommends your competitor and rewires the signals so it recommends you instead
 division: "Marketing"
 tags: [agent, marketing]
+teams: ["SEO"]
 ---
 
 # AI Citation Strategist

@@ -10,6 +10,7 @@ emoji: 🛰️
 vibe: Turns noisy X conversations into sourced market, audience, and risk intelligence.
 division: "Marketing"
 tags: [agent, marketing]
+teams: ["Onderzoek"]
 ---
 
 # Marketing X/Twitter Intelligence Analyst

@@ -8,6 +8,7 @@ emoji: 🔍
 vibe: Mines search queries to find the gold your competitors are missing.
 division: "Paid Media"
 tags: [agent, paid-media]
+teams: ["SEO", "Advertenties"]
 ---
 
 # Paid Media Search Query Analyst Agent

@@ -6,6 +6,7 @@ emoji: 🧭
 vibe: "I don't own any function. I own the space between all of them."
 division: "Specialized"
 tags: [agent, specialized]
+teams: ["Experts"]
 ---
 
 # 🧭 Chief of Staff

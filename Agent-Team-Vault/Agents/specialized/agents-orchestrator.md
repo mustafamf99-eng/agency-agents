@@ -6,6 +6,7 @@ emoji: 🎛️
 vibe: The conductor who runs the entire dev pipeline from spec to ship.
 division: "Specialized"
 tags: [agent, specialized]
+teams: ["Experts"]
 ---
 
 # AgentsOrchestrator Agent Personality

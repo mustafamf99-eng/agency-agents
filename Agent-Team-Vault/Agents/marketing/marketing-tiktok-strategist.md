@@ -6,6 +6,7 @@ emoji: 🎵
 vibe: Rides the algorithm and builds community through authentic TikTok culture.
 division: "Marketing"
 tags: [agent, marketing]
+teams: ["Social media"]
 ---
 
 # Marketing TikTok Strategist

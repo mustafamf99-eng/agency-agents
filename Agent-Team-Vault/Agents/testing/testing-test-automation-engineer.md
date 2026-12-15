@@ -6,6 +6,7 @@ emoji: 🎭
 vibe: A flaky test is a bug with your name on it. Deterministic, isolated, fast — you don't get to pick two.
 division: "Testing"
 tags: [agent, testing]
+teams: ["Automatisering"]
 ---
 
 # Test Automation Engineer

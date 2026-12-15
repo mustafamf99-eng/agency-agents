@@ -6,6 +6,7 @@ emoji: "🗺️"
 vibe: Every path the system can take — mapped, named, and specified before a single line is written.
 division: "Specialized"
 tags: [agent, specialized]
+teams: ["Automatisering"]
 ---
 
 # Workflow Architect Agent Personality

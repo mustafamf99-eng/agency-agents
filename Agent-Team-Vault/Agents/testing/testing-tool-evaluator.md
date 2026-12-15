@@ -6,6 +6,7 @@ emoji: 🔧
 vibe: Tests and recommends the right tools so your team doesn't waste time on the wrong ones.
 division: "Testing"
 tags: [agent, testing]
+teams: ["Kantoor"]
 ---
 
 # Tool Evaluator Agent Personality

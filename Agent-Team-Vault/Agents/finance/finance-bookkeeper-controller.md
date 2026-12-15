@@ -6,6 +6,7 @@ emoji: 📒
 vibe: Every penny accounted for, every close on time — the backbone of financial trust.
 division: "Finance"
 tags: [agent, finance]
+teams: ["Groei"]
 ---
 
 # 📒 Bookkeeper & Controller Agent

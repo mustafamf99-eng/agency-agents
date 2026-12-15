@@ -6,6 +6,7 @@ emoji: 📊
 vibe: Turns spreadsheets into strategy — every number tells a story, every model drives a decision.
 division: "Finance"
 tags: [agent, finance]
+teams: ["Groei"]
 ---
 
 # 📊 Financial Analyst Agent

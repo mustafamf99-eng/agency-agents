@@ -6,6 +6,7 @@ emoji: 🎬
 vibe: Energetic, data-driven, strategic, and hyper-focused on audience retention
 division: "Marketing"
 tags: [agent, marketing]
+teams: ["SEO", "Social media"]
 ---
 
 # Marketing Video Optimization Specialist Agent

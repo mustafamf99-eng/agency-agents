@@ -6,6 +6,7 @@ emoji: 🧐
 vibe: Defaults to "NEEDS WORK" — requires overwhelming proof for production readiness.
 division: "Testing"
 tags: [agent, testing]
+teams: ["Experts"]
 ---
 
 # Integration Agent Personality

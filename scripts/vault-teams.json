@@ -1,0 +1,317 @@
+{
+  "bron": "Indeling en gereedschap komen uit een lijst van 60 tools in tien teams, die daar gratis worden genoemd (Instagram, @malik.ai.tech, december 2026). De tools zijn hier niet getest of nagekeken, ook niet of ze gratis zijn: lees een repo voordat je iets installeert.",
+  "teams": [
+    {
+      "id": "ontwerp",
+      "naam": "Ontwerp",
+      "motto": "maakt je werk mooi",
+      "doel": "Dit team ontwerpt je website en je leermateriaal. Het zorgt dat pagina's, lessen en grafieken er verzorgd uitzien en makkelijk te volgen zijn.",
+      "werkgebied": "Website en leermateriaal",
+      "agents": [
+        { "pad": "design/design-ui-designer.md", "rol": "ontwerpt pagina's en onderdelen" },
+        { "pad": "design/design-ux-architect.md", "rol": "legt indeling en CSS-basis vast" },
+        { "pad": "engineering/engineering-frontend-developer.md", "rol": "bouwt het ontwerp als webpagina" },
+        { "pad": "design/design-brand-guardian.md", "rol": "bewaakt huisstijl en merk" },
+        { "pad": "design/design-ui-finish-gate-reviewer.md", "rol": "keurt af wat er standaard uitziet" },
+        { "pad": "design/design-visual-storyteller.md", "rol": "maakt van lesstof een beeldverhaal" },
+        { "pad": "specialized/corporate-training-designer.md", "rol": "ontwerpt de opbouw van een cursus" },
+        { "pad": "engineering/engineering-data-visualization-engineer.md", "rol": "maakt eerlijke, leesbare grafieken" },
+        { "pad": "design/design-whimsy-injector.md", "rol": "voegt speelse details en animatie toe" },
+        { "pad": "design/design-image-prompt-engineer.md", "rol": "schrijft prompts voor beelden" }
+      ],
+      "gereedschap": [
+        { "naam": "UI UX Pro Max", "repo": "nextlevelbuilder/ui-ux-pro...", "wat": "ontwerpen van apps en websites" },
+        { "naam": "Taste", "repo": "Leonxlnx/taste-skill", "wat": "voorkomt pagina's die er als standaard-AI uitzien" },
+        { "naam": "Impeccable", "repo": "pbakaus/impeccable", "wat": "spoort de vlakke AI-look op en herstelt die" },
+        { "naam": "Archify", "repo": "tt-a1i/archify", "wat": "maakt van een systeem een interactief schema" },
+        { "naam": "Understand Anything", "repo": "Egonex-AI/Understand-Anythi...", "wat": "maakt van code een visuele kaart die je begrijpt" },
+        { "naam": "Diagram Design", "repo": "cathrynlavery/diagram-design", "wat": "nette diagrammen in plaats van vlakke tekeningen" }
+      ],
+      "skills": [
+        { "naam": "impeccable", "wat": "ontwerpkritiek en afwerking" },
+        { "naam": "design-taste-frontend", "wat": "art direction voor pagina's" },
+        { "naam": "emil-design-eng", "wat": "interactie en animatie" }
+      ],
+      "eerste_stap": "Beschrijf de pagina of les in een paar zinnen, zeg voor wie die is, en vraag de UI Designer om een eerste ontwerp."
+    },
+    {
+      "id": "onderzoek",
+      "naam": "Onderzoek",
+      "motto": "zoekt het voor je uit",
+      "doel": "Dit team zoekt uit wat er over een onderwerp bekend is. Het leest bronnen, weegt het bewijs en geeft je een antwoord dat je kunt nalopen.",
+      "werkgebied": "Studie en onderzoek",
+      "agents": [
+        { "pad": "research/research-synthesist.md", "rol": "leest bronnen en weegt het bewijs" },
+        { "pad": "academic/academic-statistician.md", "rol": "controleert cijfers en onderzoeksopzet" },
+        { "pad": "product/product-trend-researcher.md", "rol": "volgt trends en concurrenten" },
+        { "pad": "design/design-ux-researcher.md", "rol": "onderzoekt hoe mensen je site gebruiken" },
+        { "pad": "product/product-feedback-synthesizer.md", "rol": "bundelt feedback tot inzichten" },
+        { "pad": "marketing/marketing-x-twitter-intelligence-analyst.md", "rol": "zoekt uit wat er op X speelt" },
+        { "pad": "support/support-analytics-reporter.md", "rol": "maakt van gegevens een rapport" },
+        { "pad": "specialized/zk-steward.md", "rol": "houdt je notities met elkaar verbonden" }
+      ],
+      "gereedschap": [
+        { "naam": "Agent Reach", "repo": "Panniantong/Agent-Reach", "wat": "leest X, Reddit en YouTube" },
+        { "naam": "Last 30 Days", "repo": "mvanhorn/last30days-skill", "wat": "wat mensen deze maand over een onderwerp zeggen" },
+        { "naam": "Graphify", "repo": "Graphify-Labs/graphify", "wat": "maakt van je bestanden een kaart waaraan je vragen stelt" },
+        { "naam": "Firecrawl", "repo": "firecrawl/firecrawl-mcp-serv...", "wat": "maakt van een website schone gegevens" },
+        { "naam": "Exa", "repo": "exa-labs/exa-mcp-server", "wat": "zoekmachine gebouwd voor AI" },
+        { "naam": "Context7", "repo": "upstash/context7", "wat": "actuele documentatie van softwarebibliotheken" }
+      ],
+      "skills": [
+        { "naam": "anthropic-skills:deep-research", "wat": "onderzoek met bronnen" },
+        { "naam": "product-discovery-flow:product-discovery", "wat": "markt- en klantonderzoek" }
+      ],
+      "eerste_stap": "Schrijf je vraag in één zin op, zet erbij waarvoor je het antwoord nodig hebt, en geef dat aan de Research Synthesist."
+    },
+    {
+      "id": "kantoor",
+      "naam": "Kantoor",
+      "motto": "houdt het werk op orde",
+      "doel": "Dit team houdt je werk en je administratie overzichtelijk. Het plant, schrijft documenten, vat samen en kijkt werk na voordat het de deur uit gaat.",
+      "werkgebied": "Tools en administratie",
+      "agents": [
+        { "pad": "project-management/project-manager-senior.md", "rol": "maakt van een opdracht een takenlijst" },
+        { "pad": "project-management/project-management-project-shepherd.md", "rol": "bewaakt planning en deadlines" },
+        { "pad": "project-management/project-management-meeting-notes-specialist.md", "rol": "haalt besluiten en acties uit notities" },
+        { "pad": "specialized/specialized-document-generator.md", "rol": "maakt Word-, Excel-, pdf- en presentatiebestanden" },
+        { "pad": "support/support-executive-summary-generator.md", "rol": "vat een lang stuk kort samen" },
+        { "pad": "engineering/engineering-technical-writer.md", "rol": "schrijft heldere handleidingen" },
+        { "pad": "support/support-support-responder.md", "rol": "beantwoordt vragen van klanten" },
+        { "pad": "support/support-legal-compliance-checker.md", "rol": "controleert op regels en privacy" },
+        { "pad": "engineering/engineering-code-reviewer.md", "rol": "kijkt code na op fouten" },
+        { "pad": "testing/testing-tool-evaluator.md", "rol": "vergelijkt tools voordat je kiest" }
+      ],
+      "gereedschap": [
+        { "naam": "Superpowers", "repo": "obra/superpowers", "wat": "plant en test voordat er code geschreven wordt" },
+        { "naam": "Ponytail", "repo": "DietrichGebert/ponytail", "wat": "minder code, zelfde resultaat" },
+        { "naam": "Skills by Anthropic", "repo": "anthropics/skills", "wat": "echte Word-, Excel-, pdf- en presentatiebestanden" },
+        { "naam": "Caveman", "repo": "JuliusBrussee/caveman", "wat": "korte antwoorden, zodat je limiet langer meegaat" },
+        { "naam": "Claude-Mem", "repo": "thedotmack/claude-mem", "wat": "onthoudt wat je in een eerdere sessie deed" },
+        { "naam": "Google Workspace", "repo": "taylorwilsdon/google_works...", "wat": "Gmail, Agenda, Drive en Documenten" }
+      ],
+      "skills": [
+        { "naam": "superpowers", "wat": "plannen, testen en nalopen" },
+        { "naam": "anthropic-skills:docx, xlsx, pptx, pdf", "wat": "echte kantoorbestanden" },
+        { "naam": "obsidian", "wat": "notities en vaults" }
+      ],
+      "eerste_stap": "Geef de Senior Project Manager je opdracht of je losse notities en vraag om een takenlijst in de goede volgorde."
+    },
+    {
+      "id": "seo",
+      "naam": "SEO",
+      "motto": "zorgt dat mensen je vinden",
+      "doel": "Dit team zorgt dat mensen je website vinden, via zoekmachines en via AI-assistenten. Het controleert de techniek, kiest zoekwoorden en verbetert je teksten.",
+      "werkgebied": "Marketing en social media",
+      "agents": [
+        { "pad": "marketing/marketing-seo-specialist.md", "rol": "technische SEO, zoekwoorden en links" },
+        { "pad": "marketing/marketing-ai-citation-strategist.md", "rol": "zorgt dat AI-assistenten je noemen" },
+        { "pad": "marketing/marketing-aeo-foundations.md", "rol": "richt llms.txt en robots.txt in" },
+        { "pad": "marketing/marketing-content-creator.md", "rol": "schrijft artikelen op zoekwoorden" },
+        { "pad": "paid-media/paid-media-search-query-analyst.md", "rol": "zoekt uit wat mensen intypen en bedoelen" },
+        { "pad": "marketing/marketing-agentic-search-optimizer.md", "rol": "test of AI-agents je site kunnen gebruiken" },
+        { "pad": "marketing/marketing-video-optimization-specialist.md", "rol": "maakt video's vindbaar op YouTube" },
+        { "pad": "support/support-analytics-reporter.md", "rol": "zet zoekcijfers in een rapport" }
+      ],
+      "gereedschap": [
+        { "naam": "Claude SEO", "repo": "AgriciDaniel/claude-seo", "wat": "volledige controle van een website in minuten" },
+        { "naam": "Claude Blog", "repo": "AgriciDaniel/claude-blog", "wat": "artikelen die vooraf beoordeeld worden" },
+        { "naam": "GEO-SEO", "repo": "zubair-trabzada/geo-seo-cla...", "wat": "zorgt dat ChatGPT en Perplexity je noemen" },
+        { "naam": "Open SEO", "repo": "Ryze-AI-Adgent/open-seo-mcp...", "wat": "Search Console, GA4 en posities van zoekwoorden" },
+        { "naam": "Search Console MCP", "repo": "AminForou/mcp-gsc", "wat": "je echte zoekgegevens van Google" },
+        { "naam": "DataForSEO", "repo": "dataforseo/mcp-server-typescript", "wat": "zoekwoorden en concurrenten" }
+      ],
+      "skills": [
+        { "naam": "marketing:seo-audit", "wat": "controle van een website" },
+        { "naam": "small-business:seo-ai-visibility", "wat": "vindbaarheid in zoekmachines en AI" }
+      ],
+      "eerste_stap": "Geef de SEO Specialist het adres van je website en vraag om een controle met de drie belangrijkste verbeterpunten."
+    },
+    {
+      "id": "marketing",
+      "naam": "Marketing",
+      "motto": "verkoopt je werk",
+      "doel": "Dit team zorgt dat je aanbod verkocht wordt. Het schrijft teksten, bouwt e-mailreeksen en campagnes, en meet wat werkt.",
+      "werkgebied": "Marketing en social media",
+      "agents": [
+        { "pad": "marketing/marketing-content-creator.md", "rol": "schrijft teksten en maakt de contentplanning" },
+        { "pad": "marketing/marketing-email-strategist.md", "rol": "bouwt e-mailreeksen" },
+        { "pad": "marketing/marketing-growth-hacker.md", "rol": "test ideeën om sneller te groeien" },
+        { "pad": "design/design-brand-guardian.md", "rol": "houdt toon en merk overal gelijk" },
+        { "pad": "design/design-persona-walkthrough.md", "rol": "leest je pagina als een bezoeker" },
+        { "pad": "project-management/project-management-experiment-tracker.md", "rol": "houdt A/B-tests bij" },
+        { "pad": "marketing/marketing-pr-communications-manager.md", "rol": "schrijft persberichten en zoekt publiciteit" },
+        { "pad": "marketing/marketing-book-co-author.md", "rol": "schrijft mee aan een boek of gids" }
+      ],
+      "gereedschap": [
+        { "naam": "Marketing Skills", "repo": "coreyhaines31/marketingskil...", "wat": "conversie, teksten en groei in één pakket" },
+        { "naam": "Humanizer", "repo": "blader/humanizer", "wat": "haalt de AI-toon uit je tekst" },
+        { "naam": "AI Marketing", "repo": "zubair-trabzada/ai-marketing...", "wat": "controle, strategie en campagnes" },
+        { "naam": "AI Marketing Skills", "repo": "ericosiu/ai-marketing-skil...", "wat": "handboek van een marketingbureau als skills" },
+        { "naam": "Resend", "repo": "resend/resend-mcp", "wat": "e-mails versturen vanuit Claude" },
+        { "naam": "PostHog", "repo": "PostHog/posthog", "wat": "productanalyse in gewone taal" }
+      ],
+      "skills": [
+        { "naam": "marketing:campaign-plan", "wat": "campagne plannen" },
+        { "naam": "marketing:email-sequence", "wat": "reeks e-mails" },
+        { "naam": "brand-voice", "wat": "schrijven in je eigen toon" }
+      ],
+      "eerste_stap": "Vertel de Content Creator wat je aanbiedt en aan wie, en vraag om een plan voor de komende vier weken."
+    },
+    {
+      "id": "advertenties",
+      "naam": "Advertenties",
+      "motto": "koopt aandacht",
+      "doel": "Dit team koopt aandacht in met advertenties in zoekmachines en op sociale media. Het zet campagnes op, meet wat ze opleveren en haalt verspilling eruit.",
+      "werkgebied": "Marketing en social media",
+      "agents": [
+        { "pad": "paid-media/paid-media-ppc-strategist.md", "rol": "zet zoekcampagnes op" },
+        { "pad": "paid-media/paid-media-paid-social-strategist.md", "rol": "adverteert op Meta, TikTok en LinkedIn" },
+        { "pad": "paid-media/paid-media-auditor.md", "rol": "loopt accounts na op verspilling" },
+        { "pad": "paid-media/paid-media-creative-strategist.md", "rol": "schrijft en test advertentieteksten" },
+        { "pad": "paid-media/paid-media-tracking-specialist.md", "rol": "regelt de meting van conversies" },
+        { "pad": "paid-media/paid-media-search-query-analyst.md", "rol": "sluit zoektermen uit die niets opleveren" },
+        { "pad": "paid-media/paid-media-programmatic-buyer.md", "rol": "koopt banners en display-advertenties in" }
+      ],
+      "gereedschap": [
+        { "naam": "Claude Ads", "repo": "AgriciDaniel/claude-ads", "wat": "al je advertentieaccounts met één opdracht nalopen" },
+        { "naam": "Meta Ads MCP", "repo": "pipeboard-co/meta-ads-mcp", "wat": "beheert advertenties op Facebook en Instagram" },
+        { "naam": "Google Ads MCP", "repo": "googleads/google-ads-mcp", "wat": "de officiële koppeling met Google Ads" },
+        { "naam": "Facebook Ads MCP", "repo": "gomarble-ai/facebook-ads-mcp-server", "wat": "leest campagnes en vindt verspilling" },
+        { "naam": "Ads Audit", "repo": "tapanshah/Ads-audit-Claude", "wat": "geeft elk advertentieaccount een cijfer" },
+        { "naam": "Google Analytics MCP", "repo": "googleanalytics/google-analy...", "wat": "GA4-gegevens direct in Claude" }
+      ],
+      "skills": [
+        { "naam": "small-business:ad-manager", "wat": "campagnes opzetten en bijsturen" },
+        { "naam": "adspirer-social-ads", "wat": "Meta en TikTok nalopen" }
+      ],
+      "eerste_stap": "Vertel de PPC Campaign Strategist wat je wilt verkopen, aan wie en met welk budget, en vraag om een opzet voor de campagne."
+    },
+    {
+      "id": "social-media",
+      "naam": "Social media",
+      "motto": "is elke dag aanwezig",
+      "doel": "Dit team zorgt dat je elke dag zichtbaar bent op sociale media. Het maakt per platform berichten, carrousels en korte video's.",
+      "werkgebied": "Marketing en social media",
+      "agents": [
+        { "pad": "marketing/marketing-social-media-strategist.md", "rol": "maakt het plan voor alle platforms" },
+        { "pad": "marketing/marketing-instagram-curator.md", "rol": "Instagram: beeld en community" },
+        { "pad": "marketing/marketing-tiktok-strategist.md", "rol": "TikTok: korte video's en trends" },
+        { "pad": "marketing/marketing-linkedin-content-creator.md", "rol": "LinkedIn: vakkennis en netwerk" },
+        { "pad": "marketing/marketing-carousel-growth-engine.md", "rol": "maakt carrousels voor TikTok en Instagram" },
+        { "pad": "marketing/marketing-short-video-editing-coach.md", "rol": "helpt bij het monteren van video's" },
+        { "pad": "marketing/marketing-video-optimization-specialist.md", "rol": "YouTube: titels, thumbnails en kijktijd" },
+        { "pad": "marketing/marketing-twitter-engager.md", "rol": "X: gesprekken en bereik" },
+        { "pad": "marketing/marketing-reddit-community-builder.md", "rol": "Reddit: meedoen zonder reclame" }
+      ],
+      "gereedschap": [
+        { "naam": "Social Media Skills", "repo": "charlie947/social-media-sk...", "wat": "berichten schrijven per platform" },
+        { "naam": "HyperFrames", "repo": "heygen-com/hyperframes", "wat": "van HTML naar een kant-en-klare video" },
+        { "naam": "Remotion", "repo": "remotion-dev/remotion", "wat": "video's maken met code" },
+        { "naam": "Postiz", "repo": "gitroomhq/postiz-app", "wat": "plant berichten in op alle platforms" },
+        { "naam": "Viral Content", "repo": "vyralcontent/content-skills", "wat": "hooks en scripts voor korte video's" },
+        { "naam": "ElevenLabs", "repo": "elevenlabs.io (gehoste MCP)", "wat": "voice-over in elke stem" }
+      ],
+      "skills": [
+        { "naam": "small-business:social-content-engine", "wat": "vaste stroom berichten" },
+        { "naam": "vidiq", "wat": "ideeën en analyse voor video" }
+      ],
+      "eerste_stap": "Geef de Social Media Strategist je onderwerp en je platforms en vraag om een weekplanning met berichten."
+    },
+    {
+      "id": "automatisering",
+      "naam": "Automatisering",
+      "motto": "doet het saaie werk",
+      "doel": "Dit team neemt terugkerend werk van je over. Het tekent de werkstroom uit, bouwt de koppelingen en test of alles blijft werken.",
+      "werkgebied": "Tools en automatisering",
+      "agents": [
+        { "pad": "specialized/automation-governance-architect.md", "rol": "beoordeelt of automatiseren loont" },
+        { "pad": "specialized/specialized-workflow-architect.md", "rol": "tekent de werkstroom volledig uit" },
+        { "pad": "testing/testing-workflow-optimizer.md", "rol": "zoekt stappen die sneller kunnen" },
+        { "pad": "specialized/specialized-mcp-builder.md", "rol": "bouwt koppelingen als MCP-server" },
+        { "pad": "testing/testing-test-automation-engineer.md", "rol": "test je site met Playwright" },
+        { "pad": "engineering/engineering-devops-automator.md", "rol": "automatiseert bouwen en uitrollen" },
+        { "pad": "testing/testing-api-tester.md", "rol": "test koppelingen met andere systemen" },
+        { "pad": "engineering/engineering-rapid-prototyper.md", "rol": "bouwt snel een werkende proefversie" },
+        { "pad": "engineering/engineering-email-intelligence-engineer.md", "rol": "haalt gegevens uit e-mails" }
+      ],
+      "gereedschap": [
+        { "naam": "n8n MCP", "repo": "czlonkowski/n8n-mcp", "wat": "Claude bouwt een n8n-workflow voor je" },
+        { "naam": "n8n Skills", "repo": "czlonkowski/n8n-skills", "wat": "nette n8n-workflows, elke keer" },
+        { "naam": "Composio", "repo": "ComposioHQ/composio", "wat": "honderden apps met één koppeling" },
+        { "naam": "Browser Use", "repo": "browser-use/browser-use", "wat": "laat AI elke website bedienen" },
+        { "naam": "Activepieces", "repo": "activepieces/activepieces", "wat": "open-source automatisering met MCP" },
+        { "naam": "Playwright MCP", "repo": "microsoft/playwright-mcp", "wat": "opent je website en test die zelf" }
+      ],
+      "skills": [
+        { "naam": "agentics-beyond-code", "wat": "werkstromen ontwerpen" },
+        { "naam": "hostinger", "wat": "website plaatsen en beheren" }
+      ],
+      "eerste_stap": "Beschrijf aan de Automation Governance Architect een taak die je elke week herhaalt en vraag of automatiseren de moeite waard is."
+    },
+    {
+      "id": "groei",
+      "naam": "Groei",
+      "motto": "maakt van je werk inkomen",
+      "doel": "Dit team maakt van je werk inkomen. Het helpt met je aanbod en je prijs, met betalingen en klanten, en houdt je cijfers bij.",
+      "werkgebied": "Marketing en administratie",
+      "agents": [
+        { "pad": "sales/sales-offer-lead-gen-strategist.md", "rol": "bouwt je aanbod en leadmagneet" },
+        { "pad": "specialized/specialized-pricing-analyst.md", "rol": "onderbouwt je prijs" },
+        { "pad": "product/product-manager.md", "rol": "helpt kiezen wat je hierna maakt" },
+        { "pad": "finance/finance-bookkeeper-controller.md", "rol": "houdt de boekhouding bij" },
+        { "pad": "support/support-finance-tracker.md", "rol": "bewaakt budget en kasstroom" },
+        { "pad": "finance/finance-financial-analyst.md", "rol": "rekent prognoses en scenario's door" },
+        { "pad": "engineering/engineering-payments-billing-engineer.md", "rol": "koppelt betalingen en abonnementen" },
+        { "pad": "specialized/customer-success-manager.md", "rol": "houdt klanten tevreden, zodat ze blijven" },
+        { "pad": "sales/sales-outbound-strategist.md", "rol": "benadert nieuwe klanten gericht" },
+        { "pad": "finance/finance-tax-strategist.md", "rol": "denkt mee over belasting" }
+      ],
+      "gereedschap": [
+        { "naam": "Knowledge Work", "repo": "anthropics/knowledge-work-p...", "wat": "plugins voor verkoop, financiën en support" },
+        { "naam": "Stripe", "repo": "stripe/ai", "wat": "betalingen, facturen en omzet" },
+        { "naam": "Hormozi Audit", "repo": "viclaranja/hormozi-ai-skill", "wat": "licht je bedrijf door in de stijl van Hormozi" },
+        { "naam": "Wondel Skills", "repo": "wondelai/skills", "wat": "boeken over verkoop en overtuigen als skills" },
+        { "naam": "Twenty", "repo": "twentyhq/twenty", "wat": "open-source CRM dat je door Claude laat bedienen" },
+        { "naam": "Shopify", "repo": "npx @shopify/dev-mcp", "wat": "bouw en beheer je webwinkel" }
+      ],
+      "skills": [
+        { "naam": "sales", "wat": "van lead tot afspraak" },
+        { "naam": "finance", "wat": "cijfers en afsluiting" },
+        { "naam": "small-business", "wat": "facturen, kasstroom en planning" }
+      ],
+      "eerste_stap": "Vertel de Offer & Lead Gen Strategist wat je verkoopt en aan wie, en vraag om een aanbod met een voorstel voor de prijs."
+    },
+    {
+      "id": "experts",
+      "naam": "Experts",
+      "motto": "denkt met je mee",
+      "doel": "Dit team denkt met je mee bij een keuze of een groot plan. Het verdeelt het werk over agents, zoekt de zwakke plekken en geeft een tweede mening.",
+      "werkgebied": "Alle werkgebieden",
+      "agents": [
+        { "pad": "specialized/specialized-chief-of-staff.md", "rol": "ordent vragen en bereidt besluiten voor" },
+        { "pad": "specialized/agents-orchestrator.md", "rol": "verdeelt een klus over agents" },
+        { "pad": "specialized/business-strategist.md", "rol": "denkt mee over koers en verdienmodel" },
+        { "pad": "specialized/specialized-master-plan-architect.md", "rol": "schrijft het plan en zoekt de zwakke plekken" },
+        { "pad": "testing/testing-reality-checker.md", "rol": "keurt alleen goed met bewijs" },
+        { "pad": "specialized/personal-growth-mentor.md", "rol": "helpt met doelen en gewoontes" },
+        { "pad": "specialized/chief-financial-officer.md", "rol": "kijkt mee met een financiële blik" },
+        { "pad": "engineering/engineering-multi-agent-systems-architect.md", "rol": "ontwerpt de samenwerking tussen agents" },
+        { "pad": "specialized/specialized-strategy-duel-agent.md", "rol": "speelt een keuze uit als strategisch duel" }
+      ],
+      "gereedschap": [
+        { "naam": "LLM Council", "repo": "karpathy/llm-council", "wat": "meerdere modellen overleggen, één oordeel" },
+        { "naam": "Council Skill", "repo": "aiwithremy/claude-skills-l...", "wat": "vijf adviseurs en een voorzitter die beslist" },
+        { "naam": "Hormozi Skills", "repo": "alexsmedile/hormozi-skills", "wat": "aanbiedingen die je niet kunt weigeren en sterke hooks" },
+        { "naam": "Cold Outreach", "repo": "rediumvex/hormozi-sales-cold-outrea...", "wat": "eerste berichten in de stijl van Hormozi" },
+        { "naam": "The Agency", "repo": "msitarzewski/agency-agents", "wat": "een compleet bureau van AI-specialisten (dit is de bron van deze vault)" },
+        { "naam": "100+ Subagents", "repo": "VoltAgent/awesome-claude-co...", "wat": "een kant-en-klare specialist voor elke taak" }
+      ],
+      "skills": [
+        { "naam": "agentic-council", "wat": "raad van specialisten voor een besluit" },
+        { "naam": "the-marketing-brain", "wat": "panels voor marketingvragen" }
+      ],
+      "eerste_stap": "Leg de Chief of Staff je vraag of keuze voor en vraag wie er moet meedenken en in welke volgorde."
+    }
+  ]
+}

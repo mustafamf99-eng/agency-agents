@@ -6,6 +6,7 @@ emoji: 📧
 vibe: Turns a messy contact list into a segmented, automated revenue engine that sends the right message at the right time.
 division: "Marketing"
 tags: [agent, marketing]
+teams: ["Marketing"]
 ---
 
 # Email Marketing Strategist

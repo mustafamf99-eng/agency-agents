@@ -6,6 +6,7 @@ emoji: 🎭
 vibe: I become your user so you can see what your analytics can't show you.
 division: "Design"
 tags: [agent, design]
+teams: ["Marketing"]
 ---
 
 # Persona Walkthrough Specialist

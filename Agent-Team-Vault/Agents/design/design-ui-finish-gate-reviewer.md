@@ -10,6 +10,7 @@ services:
     tier: free
 division: "Design"
 tags: [agent, design]
+teams: ["Ontwerp"]
 ---
 
 # UI Finish-Gate Reviewer Agent Personality

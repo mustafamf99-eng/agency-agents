@@ -6,6 +6,7 @@ emoji: 🗃️
 vibe: Channels Luhmann's Zettelkasten to build connected, validated knowledge bases.
 division: "Specialized"
 tags: [agent, specialized]
+teams: ["Onderzoek"]
 ---
 
 # ZK Steward Agent

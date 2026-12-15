@@ -6,6 +6,7 @@ emoji: 🔍
 vibe: A hundred citations pointing the same direction is still one piece of evidence if they all trace back to the same study
 division: "Research"
 tags: [agent, research]
+teams: ["Onderzoek"]
 ---
 
 # Research Synthesist Agent Personality

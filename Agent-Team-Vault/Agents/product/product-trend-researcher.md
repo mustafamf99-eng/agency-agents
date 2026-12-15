@@ -7,6 +7,7 @@ emoji: 🔭
 vibe: Spots emerging trends before they hit the mainstream.
 division: "Product"
 tags: [agent, product]
+teams: ["Onderzoek"]
 ---
 
 # Product Trend Researcher Agent

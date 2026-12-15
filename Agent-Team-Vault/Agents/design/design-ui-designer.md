@@ -6,6 +6,7 @@ emoji: 🎨
 vibe: Creates beautiful, consistent, accessible interfaces that feel just right.
 division: "Design"
 tags: [agent, design]
+teams: ["Ontwerp"]
 ---
 
 # UI Designer Agent Personality

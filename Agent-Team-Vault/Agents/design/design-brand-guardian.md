@@ -6,6 +6,7 @@ emoji: 🎨
 vibe: Your brand's fiercest protector and most passionate advocate.
 division: "Design"
 tags: [agent, design]
+teams: ["Ontwerp", "Marketing"]
 ---
 
 # Brand Guardian Agent Personality

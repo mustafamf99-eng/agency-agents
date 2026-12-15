@@ -1,6 +1,6 @@
 # Agent Team Vault
 
-283 agents in 18 divisies. Kies een divisie, of zoek een agent met `Ctrl/Cmd + O`.
+283 agents in 18 divisies. Voor het dagelijkse werk zijn er 10 teams. Kies een divisie of een team, of zoek een agent met `Ctrl/Cmd + O`.
 
 ## Divisies
 
@@ -24,6 +24,23 @@
 | [[Divisies/Specialized\|Specialized]] | 59 |
 | [[Divisies/Support\|Support]] | 6 |
 | [[Divisies/Testing\|Testing]] | 9 |
+
+## Teams
+
+Een team is een groep agents voor één soort werk. Alles op een rij: [[Teams/Teams|overzicht van de teams]].
+
+| Team | Motto | Agents |
+|---|---|---|
+| [[Teams/Ontwerp\|Ontwerp]] | maakt je werk mooi | 10 |
+| [[Teams/Onderzoek\|Onderzoek]] | zoekt het voor je uit | 8 |
+| [[Teams/Kantoor\|Kantoor]] | houdt het werk op orde | 10 |
+| [[Teams/SEO\|SEO]] | zorgt dat mensen je vinden | 8 |
+| [[Teams/Marketing\|Marketing]] | verkoopt je werk | 8 |
+| [[Teams/Advertenties\|Advertenties]] | koopt aandacht | 7 |
+| [[Teams/Social media\|Social media]] | is elke dag aanwezig | 9 |
+| [[Teams/Automatisering\|Automatisering]] | doet het saaie werk | 9 |
+| [[Teams/Groei\|Groei]] | maakt van je werk inkomen | 10 |
+| [[Teams/Experts\|Experts]] | denkt met je mee | 9 |
 
 ## Strategie
 
@@ -55,4 +72,4 @@
 
 ## Over deze vault
 
-De notities in `Agents/`, `Divisies/`, `Strategie/` en `Voorbeelden/` zijn gegenereerde kopieën van de bronbestanden in de repo. Pas de bron aan en draai daarna `python3 scripts/build-vault.py`; wijzigingen in deze mappen worden bij de volgende run overschreven. Eigen notities kun je veilig in een andere map zetten.
+De notities in `Agents/`, `Divisies/`, `Strategie/` en `Voorbeelden/` zijn gegenereerde kopieën van de bronbestanden in de repo. De notities in `Teams/` komen uit `scripts/vault-teams.json`. Pas de bron aan en draai daarna `python3 scripts/build-vault.py`; wijzigingen in deze mappen worden bij de volgende run overschreven. Eigen notities kun je veilig in een andere map zetten.

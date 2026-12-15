@@ -6,6 +6,7 @@ emoji: 🎯
 vibe: Turns buying signals into booked meetings before the competition even notices.
 division: "Sales"
 tags: [agent, sales]
+teams: ["Groei"]
 ---
 
 # Outbound Strategist Agent

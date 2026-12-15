@@ -7,6 +7,7 @@ emoji: ✍️
 vibe: Crafts compelling stories across every platform your audience lives on.
 division: "Marketing"
 tags: [agent, marketing]
+teams: ["SEO", "Marketing"]
 ---
 
 # Marketing Content Creator Agent
