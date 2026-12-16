@@ -34,6 +34,10 @@ Usage:
   python3 scripts/build-vault.py          # regenerate the vault
   python3 scripts/build-vault.py --check  # exit 1 if the vault is out of date
 
+CI (.github/workflows/check-vault.yml) runs --check and
+scripts/test-build-vault.py on every pull request, so a PR that changes a
+source file without rebuilding the vault fails.
+
 Standard library only.
 """
 

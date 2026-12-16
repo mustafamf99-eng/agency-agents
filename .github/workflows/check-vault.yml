@@ -1,0 +1,26 @@
+name: Check Agent Team Vault
+
+# Runs on every PR (no path filter on purpose): the vault is generated from
+# every division folder, strategy/, examples/, divisions.json and
+# scripts/vault-teams.json, so almost any change can make it stale.
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+jobs:
+  check-vault:
+    name: Agent-Team-Vault matches its sources
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Test build-vault.py
+        run: python3 scripts/test-build-vault.py
+
+      - name: Vault is up to date (fix with python3 scripts/build-vault.py)
+        run: python3 scripts/build-vault.py --check
