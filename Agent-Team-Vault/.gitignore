@@ -2,3 +2,6 @@
 .obsidian/workspace*.json
 .obsidian/cache
 .trash/
+
+# Eigen notities (Werk/) blijven lokaal; zie Strategie/Obsidian-Workflow-Strategy-Agent
+Werk/
